@@ -2,12 +2,16 @@
 
 A PyTorch implementation of "**LEGATO: Learning to Forget Identity in Generative Models via Trajectory-consistent Neural ODE**". 
 
+🎉**News**: I’m delighted to share that our paper has been accepted to AAAI 2027!
+
+✨**A personal note**: I believe the core idea is worth exploring further, but this particular setting is too narrow to serve as a main direction for future research. The paper faced many setbacks during the submission process, and I’m very grateful to the reviewers and the area chair for their support of this work.
+
+✅The supplementary material accompanying the main paper is available in **AAAI27_LEGATO_Supplementary_Material.pdf**. Due to space constraints in the main paper, we have made it available here for reference.
 
 
 # Overview
 
 **LEGATO** is a Neural ODE-based generative unlearning method to preserve generative capability while achieve the identity unlearning. **The core idea behind LEGATO is to model the unlearning process as a continuous trajectory**, reducing impact on model utility when unlearning specific identity.
-
 
 
 # Getting Started
